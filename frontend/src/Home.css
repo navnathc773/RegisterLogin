@@ -1,0 +1,39 @@
+/* Navbar Container */
+.navbar {
+  display: flex;
+  gap: 20px;
+  background: #282c34;
+  padding: 15px 30px;
+  border-radius: 10px;
+  justify-content: center;
+}
+
+/* Nav Links */
+.nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  background: #444c56;
+  color: #61dafb;
+}
+
+/* Active link (NavLink auto applies "active") */
+.nav-link.active {
+  background: #61dafb;
+  color: #282c34;
+  font-weight: bold;
+}
+
+/* Page content below navbar */
+.content {
+  margin-top: 20px;
+  padding: 20px;
+  font-size: 18px;
+}
